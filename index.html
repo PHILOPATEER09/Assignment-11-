@@ -1,0 +1,59 @@
+
+<html >
+<head>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+ <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="blue-800">
+
+    <div id="login" class="login card1 container pt-5 mt-5 g-4  w-75 d-flex flex-column text-center justify-content-center align-items-center ">
+<h2>Smart Login System</h2>
+<input id="loginEmail" type="email" placeholder="Enter Your Email" class="form-control mt-2 w-75 text-white" >
+<input id="loginPassword" type="password" class="form-control w-75 mt-2 text-white" placeholder="Enter Your Password"  >
+<button type="button" id="loginButton" class="btn btn-outline-info w-75 mt-4 py-2">Login</button>
+<p class="text-white mt-4 ">Don't have an account? <a href="#" id="goToSignUp">Sign Up</a></p>
+    </div>
+
+
+
+    <div id="signUp" class="signUp card1 container pt-5 mt-5 g-4  w-75 d-flex flex-column text-center justify-content-center align-items-center d-none ">
+<h2>Smart Login System</h2>
+<input id="signName" type="text" placeholder="Enter Your name" class="form-control mt-2 w-75 text-white" >
+<input id="signEmail" type="email" placeholder="Enter Your Email" class="form-control mt-2 w-75 text-white" >
+<input id="signPassword" type="password" class="form-control w-75 mt-2 text-white" placeholder="Enter Your Password"  >
+<button type="button"  id="signUpButton" class="btn btn-outline-info w-75 mt-4 py-2">Sign Up</button>
+<p class="text-white mt-4 ">Don't have an account? <a href="#" id="goToLogin">Login</a></p>
+    </div>
+
+
+
+    <div id="home" class="position-relative d-none ">
+<div class="header">
+  <nav class="navbar ">
+  <div class="container ">
+    <a class="navbar-brand text-white fs-3 ">SMART LOGIN</a>
+    <form class="d-flex" role="search">
+
+      <button id="logout" class="btn btn-outline-warning text-white p-2 fs-5 mt-3" type="button">LogOut</button>
+    </form>
+  </div>
+</nav>
+</div>
+
+<div id="message">
+    <h2>Welcome, <span id="username"></span></h2>
+</div>
+
+    </div>
+
+
+
+
+
+    
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

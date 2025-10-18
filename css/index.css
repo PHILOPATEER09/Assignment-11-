@@ -1,0 +1,91 @@
+body{
+
+background-color: #24353F;
+
+}
+
+
+
+.card1{
+height:400px;
+border: 1px solid ;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    padding: 0px;
+}
+.card1 h2{
+
+color: #17A2B8;
+font-size: 50px;
+}
+
+
+.card1 input{
+
+background-color: transparent;
+color: white;
+
+}
+.card1 input:focus{
+
+background-color: transparent;
+
+}
+
+.card1 button{
+
+transition: all 0.5s;
+
+}
+
+.card1 button:hover{
+
+color:white ;
+
+}
+
+
+.card1 input::placeholder{
+
+color: white;
+padding: 4px ;
+}
+
+.card1 a{
+text-decoration: none;
+color: white;
+
+}
+
+.card1 a:hover{
+text-decoration: underline;
+
+}
+
+
+.header{
+
+box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
+
+#message{
+    position: absolute;
+    height: 150px;
+    width: 400px;
+    color: white;
+    font-size: 50px;
+    text-align: center;
+       top:400px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+
+    
+display: flex;
+flex:row;
+justify-content: center;
+align-items: center;
+box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
